@@ -1,0 +1,6 @@
+﻿,selection,portfolio,period,CAGR (%),Sharpe,MDD (%),Volatility (%),연간 리밸런싱
+train_selected_train,train_best,eq55_dom30_dur40_cash5,2012-02-29 ~ 2019-12-31,7.57,0.691,-6.29,5.97,4.0
+train_selected_test,train_best,eq55_dom30_dur40_cash5,2020-01-31 ~ 2026-05-31,15.77,1.198,-12.48,9.99,3.9
+full_best_full,full_sample_best,eq55_dom30_dur70_cash5,2012-02-29 ~ 2026-05-31,11.33,0.964,-11.31,8.0,4.0
+full_best_test,full_sample_best,eq55_dom30_dur70_cash5,2020-01-31 ~ 2026-05-31,16.06,1.241,-11.31,9.84,3.9
+anchor_test,anchor,anchor,2020-01-31 ~ 2026-05-31,10.53,1.119,-6.96,6.19,3.9
